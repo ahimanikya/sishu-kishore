@@ -19,7 +19,7 @@ test('December and January drafts retain original poems with independent navigat
     const html=read(route);
     assert.match(html, /<html lang="or"/);
     assert.match(html, /<meta[^>]*content="noindex, follow"[^>]*name="robots"|<meta[^>]*name="robots"[^>]*content="noindex, follow"/);
-    assert.match(html, route === december+'index.html' ? /ସମ୍ପାଦକୀୟ ସମୀକ୍ଷା ପାଇଁ ଖସଡ଼ା/ : /ସମ୍ପାଦକୀୟ ସମୀକ୍ଷା ଓ ଅନୁମୋଦନ ଅପେକ୍ଷାରେ/);
+    if(route !== december+'index.html')assert.match(html, /ସମ୍ପାଦକୀୟ ସମୀକ୍ଷା ଓ ଅନୁମୋଦନ ଅପେକ୍ଷାରେ/);
     assert.doesNotMatch(html, /data-reading-issue|data-reader-article|data-quiet-reader|editorial-private/);
     assert.doesNotMatch(html, /<a[^>]+href="\/editions\/2026-11\//);
   }
@@ -50,7 +50,7 @@ test('December review contains all seventeen writings in order and three origina
   const expected=Array.from({length:17},(_,i)=>`article-${String(i+1).padStart(2,'0')}.html`);
   const entries=[...landing.matchAll(/<a\b[^>]*>/g)].map(m=>m[0]).filter(tag=>/class="content-title"/.test(tag)).map(tag=>tag.match(/href="([^"]+)"/)[1]);
   assert.deepEqual(entries,expected,'Contents must retain all seventeen entries and their editorial order');
-  assert.match(reader,/ସମ୍ପାଦକୀୟ ସମୀକ୍ଷା ପାଇଁ ଖସଡ଼ା/);
+  assert.doesNotMatch(landing + reader, /class="draft-label"|class="review-note"/);
   const bodies=[];
   for(const filename of expected){
     const page=read(december+filename),body=literaryBodies(page);
