@@ -36,8 +36,10 @@ issues=json.loads((ROOT/'edition-reader.json').read_text()); articles={i['href']
 writer_profiles={w['route']:w for w in json.loads(Path('provenance/writer-research-2026-10-10.json').read_text())['writers']}
 books={b['landing']:b for f in (ROOT/'books').glob('*/book.json') for b in [json.loads(f.read_text())]}
 # Remove stale text exports when an approved article is withdrawn.
+def text_id(route):
+ return route.strip('/').removesuffix('.html').replace('/', '-') if route.startswith('/editions/') and not route.startswith('/editions/2026-11/') else Path(route).stem
 for stale in (ROOT/'reading-text').glob('*.txt'):
- if stale.stem not in {Path(route).stem for route in articles}:stale.unlink()
+ if stale.stem not in {text_id(route) for route in articles}:stale.unlink()
 urls=[]; records=[]; article_count=0
 for path in sorted(ROOT.rglob('*.html')):
  html=path.read_text();tree=Tree(html);nodes=list(tree.root.all());route='/'+path.relative_to(ROOT).as_posix();actual=route[:-10] if route.endswith('index.html') else route
@@ -67,7 +69,7 @@ for path in sorted(ROOT.rglob('*.html')):
   article={'@type':'Article','@id':canonical+'#article','headline':title,'inLanguage':'or','url':canonical,'mainEntityOfPage':{'@id':canonical+'#page'},'image':image,'isPartOf':{'@type':'PublicationIssue','name':item['edition'],'url':ORIGIN+item['issue']},'isAccessibleForFree':True}
   if item.get('byline'):article['author']={'@type':'Person','name':item['byline']}
   graph.append(article)
-  texturl='/reading-text/'+path.stem+'.txt';dest=ROOT/texturl.lstrip('/');dest.parent.mkdir(exist_ok=True)
+  texturl='/reading-text/'+text_id(route)+'.txt';dest=ROOT/texturl.lstrip('/');dest.parent.mkdir(exist_ok=True)
   dest.write_text(title+'\n'+item.get('byline','')+'\n'+item['edition']+'\nCanonical: '+canonical+'\n\n'+text+'\n')
   html=html.replace('</head>','<link data-search-discovery="true" rel="alternate" type="text/plain" href="'+texturl+'" title="Article text"/></head>')
   records.append({'type':'Article','title':title,'author':item.get('byline',''),'edition':item['edition'],'editionUrl':ORIGIN+item['issue'],'url':canonical,'textUrl':ORIGIN+texturl,'image':image,'language':'or'});article_count+=1

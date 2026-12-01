@@ -11,6 +11,8 @@ test('approved article joins reader/discovery; withdrawal removes every generate
   const route=`/published/${id}.html`,fixture=path.join(dir,'fixture.json');
   const original=fs.readFileSync(path.join(dir,'public/article-790.html'),'utf8');
   const issue=fs.readFileSync(path.join(dir,'public/current_issue.html'),'utf8').match(/data-reading-issue="([^"]+)"/)[1];
+  const [year,month]=issue.match(/(\d{4})-(\d{2})/).slice(1).map(Number);
+  const previousIssue=`/editions/${month===1?year-1:year}-${String(month===1?12:month-1).padStart(2,'0')}/`;
   const record={id,kind:'article',title:'Review fixture',body:'First paragraph.\n\nSecond paragraph.',byline:'Release fixture',issue,page:'',image:cfg.fallback,state:'published',publishedAt:'2026-10-10T00:00:00Z'};
   const run=items=>{
    fs.writeFileSync(fixture,JSON.stringify(items));
@@ -34,7 +36,7 @@ test('approved article joins reader/discovery; withdrawal removes every generate
   attempt=spawnSync(process.execPath,['scripts/editorial/check-current-authors.mjs'],{cwd:dir,encoding:'utf8'});
   assert.notEqual(attempt.status,0);
   assert.match(attempt.stderr,/More than one contribution/);
-  fs.writeFileSync(fixture,JSON.stringify([record,{...second,issue:'/editions/2026-10/'}]));
+  fs.writeFileSync(fixture,JSON.stringify([record,{...second,issue:previousIssue}]));
   attempt=spawnSync(process.execPath,['scripts/sync-publications.mjs'],{cwd:dir,env:{...process.env,NODE_ENV:'test',PUBLICATIONS_FIXTURE:fixture},encoding:'utf8'});
   assert.equal(attempt.status,0,attempt.stderr);
   attempt=spawnSync(process.execPath,['scripts/editorial/check-current-authors.mjs'],{cwd:dir,encoding:'utf8'});

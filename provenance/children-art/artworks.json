@@ -2,11 +2,47 @@
   "source": "https://www.shishukishora.com/activity_children.php",
   "retrieved": "2026-10-10",
   "homepage_issue": {
-    "number": 35,
-    "edition_title": "ନଭେମ୍ବର: ୨୦୨୬",
-    "edition_route": "/editions/2026-11/"
+    "number": 36,
+    "edition_title": "ଡିସେମ୍ବର: ୨୦୨୬",
+    "edition_route": "/editions/2026-12/"
   },
   "artworks": [
+    {
+      "source": "Editor-approved December 2026 drawing",
+      "name": "ଶ୍ରୀଶା ଆଦିତ୍ରୀ ପ୍ରଧାନ",
+      "caption": "ଷଷ୍ଠ ଶ୍ରେଣୀ\nବେଙ୍ଗାଲୁରୁ",
+      "issue": "( ସଂଖ୍ୟା - 36 ରେ ପ୍ରକାଶିତ )",
+      "local": "/editions/2026-12/assets/child-art-1-original.png",
+      "width": 720,
+      "height": 1219,
+      "sha256": "4b7c95fc57936a146e5ab259def1cc6dedc963b587286ce3d5748c3b4442616f",
+      "display_caption": "ଶ୍ରୀଶା ଆଦିତ୍ରୀ ପ୍ରଧାନଙ୍କ ଚିତ୍ର",
+      "caption_provenance": "Approved December original credit retained."
+    },
+    {
+      "source": "Editor-approved December 2026 drawing",
+      "name": "ଦିବ୍ୟା ଦିବ୍ୟଜ୍ୟୋତି ମହାନ୍ତି",
+      "caption": "ନବମ ଶ୍ରେଣୀ, ଓଡିଶା ଆଦର୍ଶ ବିଦ୍ୟାଳୟ, କୁଞ୍ଜ",
+      "issue": "( ସଂଖ୍ୟା - 36 ରେ ପ୍ରକାଶିତ )",
+      "local": "/editions/2026-12/assets/child-art-2-original.png",
+      "width": 811,
+      "height": 1114,
+      "sha256": "65df5e95c4ab191c037c5a7b5197fe06765e792049df70be31b38a67ffbdf078",
+      "display_caption": "ଦିବ୍ୟା ଦିବ୍ୟଜ୍ୟୋତି ମହାନ୍ତିଙ୍କ ଚିତ୍ର",
+      "caption_provenance": "Approved December original credit retained."
+    },
+    {
+      "source": "Editor-approved December 2026 drawing",
+      "name": "ଦିବ୍ୟାଂଶ ମହାନ୍ତି",
+      "caption": "ନବମ ଶ୍ରେଣୀ\nପି. ଏମ୍. କେନ୍ଦ୍ରୀୟ ବିଦ୍ୟାଳୟ ନ. ୫ ଭୁବନେଶ୍ବର",
+      "issue": "( ସଂଖ୍ୟା - 36 ରେ ପ୍ରକାଶିତ )",
+      "local": "/editions/2026-12/assets/child-art-3-original.png",
+      "width": 1198,
+      "height": 1599,
+      "sha256": "c555d678438a36c736b8401de1c9431dbd4a14b9f80c08ed24fe42c97712c5a2",
+      "display_caption": "ଦିବ୍ୟାଂଶ ମହାନ୍ତିଙ୍କ ଚିତ୍ର",
+      "caption_provenance": "Approved December original credit retained."
+    },
     {
       "source": "User-supplied November 2026 manuscript / drawing",
       "name": "ଦିବ୍ୟାନ୍ଶୁ ସାମଲ",

@@ -1,0 +1,5 @@
+.december-edition .literary-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.december-edition #children-art .art-image{display:block;position:relative;aspect-ratio:3/4;background:#f5f2e8}
+.december-edition #children-art .art-image img{display:block;inline-size:100%;block-size:100%;object-fit:contain}
+.december-edition #children-art .art-image.rotated{aspect-ratio:1599/1198}
+.december-edition #children-art .art-image.rotated img{position:absolute;inset-inline-start:50%;inset-block-start:50%;inline-size:74.921826%;block-size:133.472454%;max-inline-size:none;transform:translate(-50%,-50%) rotate(-90deg);object-fit:contain}

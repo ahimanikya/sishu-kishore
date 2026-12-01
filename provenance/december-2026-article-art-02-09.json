@@ -1,0 +1,181 @@
+{
+  "id": "december-2026-article-art-02-09",
+  "date": "2026-12-01",
+  "source_revision": "fa6f82e003737e18de9b8e5f463eccf4560a89b3",
+  "authorization": "Separate the article and include an illustration, as we did in the previous issue.",
+  "style": "November-compatible expressive2D Cartoon Natural, landscape3:2, no text",
+  "entries": [
+    {
+      "article": "/editions/2026-12/article-02.html",
+      "source": "public/review/2026-12/article-02.html",
+      "source_sha256": "ef5063fd194c34d8c0cec3f29211022665c3fdfbe7ec62ff60102874f6b3153c",
+      "asset": "public/editions/2026-12/assets/articles/article-02-v1.webp",
+      "sha256": "4996e67f7cf8be6e112234b1a092fa6592b45131f52dc7001fd7421da09917f6",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case: illustration-story. Create a landscape 3:2 children's Odia magazine illustration in expressive flat 2D cartoon natural style, confident dark outlines, simple faces, matte warm colours, restrained shadows, gentle printed-paint texture. Scene grounded in poem Badali Gala Mana: an Odia brother and sister Tukun and Tuni at a family table with their father, thoughtfully setting aside notebooks and pencils to help children whose studies were disrupted by cyclone and flood, choosing this instead of spending all their money at Bali Yatra. Show the children actively placing a small stack of new notebooks and pencils into a plain parcel while father listens warmly. Through an open window, distant festive river fair lights and a modest Ferris wheel evoke the outing they still plan. Focus on thoughtful generosity, not suffering. Contemporary modest Odisha home, no stereotypes, no text or labels or logos or watermark. Keep hands clearly attached and natural, one pair of arms each, no crowded objects, full composition suitable for uncropped article art. Not photorealistic, not 3D, no glossy rendering.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-03.html",
+      "source": "public/review/2026-12/article-03.html",
+      "source_sha256": "c0aae5bfe6e4bfad001a16101985f1eb6898536384e957e2283f3b86a3987a99",
+      "asset": "public/editions/2026-12/assets/articles/article-03-v1.webp",
+      "sha256": "570bf91003fcf6623d7a9985845d82ec0e44c64a0b6f68af937078b417885530",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Landscape 3:2 illustration for Odia children's poem December Masa Asila. A grandmother in an Odisha courtyard crouches comfortably, drawing delicate traditional white rice-paste jhoti patterns with her hand beside a small decorated wooden Manabasa Lakshmi worship stand. A child bundled in a simple shawl watches with quiet curiosity, seated nearby in warm low winter sunshine. Golden harvested paddy sheaves and marigolds at the side, a folded blanket visible indoors; cool mist in distance. This is one coherent seasonal domestic scene, not a collage of festivals. Expressive 2D cartoon natural, confident dark ink outlines, simple faces/noses, matte colours, restrained flat shadows and lightly printed-paint texture, visually consistent with classic Indian children's story magazines. Believable hands and posture. No deity likeness required, no text, no lettering, logos, watermark, photorealism or glossy3D. Full unclipped composition.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-04.html",
+      "source": "public/review/2026-12/article-04.html",
+      "source_sha256": "d7a2b8c5f2f2fd680b24ad346579ad99b3f61d0fa18f8c3d91bfb3a787df5f44",
+      "asset": "public/editions/2026-12/assets/articles/article-04-v1.webp",
+      "sha256": "79a910b2ddfb45e080e82927ee01ecf6fe795f05813fb7603f7afef36b8f7d1a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Landscape 3:2 illustration for the playful Odia children's rhyme Kaka Baia. In a sunny modest Odisha home veranda, two small children sit on a clean woven mat and share a friendly lunch, each with their own stainless steel plate of rice, dal and vegetable curry. A caring adult woman nearby welcomes the visiting child with a warm gesture; a few simple toys and closed schoolbooks are neatly set aside, suggesting play and study after eating. Friendly invitation and companionship, no magical character or monster. 2D cartoon natural children's magazine art, confident dark outlines, simple expressive faces/noses, broad matte colours, restrained flat shadows, gentle printed gouache texture. Each person two arms and correctly attached hands, comfortable natural seated legs. No text/lettering/logo/watermark, no photorealism or glossy3D, uncropped landscape composition.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-05.html",
+      "source": "public/review/2026-12/article-05.html",
+      "source_sha256": "dfd96a546b4aa3ce08ebe1aaa9c380a121bfaed0f90ece67a43ab36754bc9171",
+      "asset": "public/editions/2026-12/assets/articles/article-05-v1.webp",
+      "sha256": "7eed469b68617f65ecfb6d76ba76c2cfca6758bdfafc68e48118f047d9e2e9ca",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case illustration-story. Landscape3:2 Odia children's magazine art for poem Padẖiba Bele about study at study time and cooperative exercise/play giving energy. Show four Odia schoolchildren doing a cheerful coordinated stretch on a school playing field, all standing solidly with both feet visible, each with exactly two arms extended naturally, friendly concentration and camaraderie. School veranda at rear has neatly closed notebooks on a bench, not children neglecting class. Bright airy midday, green playing field and simple school facade; lively distinct poses but believable anatomy. Expressive2D cartoon natural like classic Indian story magazines, confident dark outlines, broad matte colors, restrained flat shadows, gentle gouache texture, simple faces/noses. No text, labels, numbers, logos or watermark; no3D, photographic detail, or overly ornate background. Full uncropped composition.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-06.html",
+      "source": "public/review/2026-12/article-06.html",
+      "source_sha256": "d645e9a2f94b878983dd178662e68b75a27d44f8a799f0db41fb9788a53d1ebe",
+      "asset": "public/editions/2026-12/assets/articles/article-06-v1.webp",
+      "sha256": "424efe6ae3ba47e14855eeb30ad189fb742258c43508bdb5a2a57c81689d448d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case illustration-story. Landscape3:2 illustration for Odia poem Saphala Heba, courage and perseverance, caring for mother and village, river continuing its journey. One determined Odia school-age girl with a small cloth schoolbag walks steadily up a gently rising uneven footpath alongside a flowing river toward her village. Her posture is balanced, carefully stepping around a small rut, hopeful expression, safely away from river edge. Farther behind her modest village homes and her mother waving from a doorway, with small cultivated green plots. Focus on independent effort and confidence rather than a dangerous adventure. Fresh morning, spacious flowing composition. Expressive2D cartoon natural magazine drawing, bold dark outlines, simple face/nose, broad matte color shapes and restrained flat shadows, subtle hand-painted texture. Exactly two arms/two legs, sound walking anatomy; no text, words, logos, watermark, photorealism or glossy3D.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-07.html",
+      "source": "public/review/2026-12/article-07.html",
+      "source_sha256": "19fa11eac31a11821de9e75ea328f9a22ca6ce9ce2e44953e8886d32f03c032e",
+      "asset": "public/editions/2026-12/assets/articles/article-07-v1.webp",
+      "sha256": "88f724b51567801a4b0038e1e39be54bad684b01ed6790e208194f52cf19eda0",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case illustration-story. Create landscape3:2 children's magazine art for the Odia story Mahata Kamaku Prashansa Mile: three fourth-grade schoolboy friends from different schools join teachers on a health-awareness visit to a hillside village, encouraging people to seek doctors rather than superstition. Show exactly three boys together in foreground, one wearing simple government-school uniform, another a plain light shirt and shorts, another simple polo/shorts, each with a clear natural pose. One holds a small plain picture-card showing only a simple doctor-with-stethoscope pictogram (no letters), the others speak kindly with a seated village elder; a female teacher stands supportively nearby. Respectful Odisha village environment with green low hill beyond, no exotic caricatures, no sick person, snakes, violence, shaman or medical procedure. Friendly constructive dialogue. Warm expressive2D cartoon natural style, confident dark outlines, broad matte colours, restrained flat shadows, lightly painted print texture, simple noses/faces, natural anatomy and attached limbs. No words, logos, watermark, photorealistic textures or glossy3D.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-08.html",
+      "source": "public/review/2026-12/article-08.html",
+      "source_sha256": "34f90c257a8bfcd390ef37a12d3f197fb1d33bd349442fee635f55d2553f0903",
+      "asset": "public/editions/2026-12/assets/articles/article-08-v1.webp",
+      "sha256": "35e54388db12f724978a8d674f85648c49d0a0a124b09c66557c93dcdfdfb77d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case illustration-story. Landscape3:2 art for Odia children's poem Phopadi Na Dia about respecting food and saving excess food, not wasting it. Close friendly kitchen-table scene: one Odia boy carefully puts an untouched extra portion of rice into a clean lidded steel food container while his mother guides him with a warm attentive look. His own plate has a sensible portion of rice, dal and vegetables, table clean with no food on the floor. Small ordinary contemporary home kitchen, turquoise shelf and modest green window plant, bright natural daylight. Focus on the child's thoughtful action and food container, not generic banquet or poverty. Expressive2D cartoon natural children's magazine drawing, confident dark outlines, matte cheerful broad colors, restrained flat shadows and gentle gouache print texture. Believable hands gripping serving spoon and container, two arms per person. No text, lettering, logos, watermark, no photorealism, no glossy3D.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    },
+    {
+      "article": "/editions/2026-12/article-09.html",
+      "source": "public/review/2026-12/article-09.html",
+      "source_sha256": "f5194f566c5c8ab27e214a0bf4cfc0d960eab7352c95cae3671a8e27caa0ed99",
+      "asset": "public/editions/2026-12/assets/articles/article-09-v1.webp",
+      "sha256": "4416975f653cce5e695fb9e1c175fbca56082abf41c8b7fa319fbac06e0700ea",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case illustration-story, conceptual astronomy illustration for an Odia children's magazine article Bindu Ru Brahmanda, from a tiny early state to the vast universe. Landscape3:2 single spacious imaginative view of space: a clearly recognizable blue Earth with cloud swirls in lower foreground, a warm small sun far off to one side, a distant spiral galaxy and many tiny stars receding into deep indigo/teal space. Several soft curved luminous arcs subtly suggest immense expanding space, not a literal explosion or a classroom scale diagram. Earth is not shown with a ring; do not create concentric orbital diagram or inaccurate planet order. A quiet sense of cosmic wonder. Expressive2D hand-drawn cartoon magazine style, confident dark outlines, broad matte color areas, restrained shading and slightly printed gouache texture, warm gold accents against deep blue. No labels, numbers, words, human figures, telescope, rocket, deity, logos or watermark. No photorealism or glossy3D. Full uncropped composition.",
+      "tool": "built-in image_gen",
+      "worker": "/root/illustrations",
+      "review": {
+        "kind": "self_review",
+        "full_size": true,
+        "outcome": "pass",
+        "scope": "Story correspondence, composition, attached limbs and hands, text absence,2D matte style. Conceptual astronomy image09 is not a scale diagram."
+      },
+      "original_retained_privately": true
+    }
+  ],
+  "limitations": [
+    "AI self-review; independent final candidate review remains coordinator responsibility.",
+    "Original literary text preserved; illustrations interpret selected scenes rather than adding literary content."
+  ]
+}

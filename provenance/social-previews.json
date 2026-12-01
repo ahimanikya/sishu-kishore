@@ -12,12 +12,6 @@
     "source": "/art/shishu-durga-cartoon-v5.webp"
   },
   {
-    "page": "/index.html",
-    "url": "https://shishukishora.com/",
-    "image": "/social/955dfc3d128e324d.jpg",
-    "source": "/editions/2026-11/assets/cover-v1.webp"
-  },
-  {
     "page": "/activities.html",
     "url": "https://shishukishora.com/activities.html",
     "image": "/social/4f4dca584369734a.jpg",
@@ -26,8 +20,8 @@
   {
     "page": "/activity_children.html",
     "url": "https://shishukishora.com/activity_children.html",
-    "image": "/social/aec694c7cf361ea3.jpg",
-    "source": "/editions/2026-11/assets/drawing-1.png"
+    "image": "/social/ea6c23913eba89be.jpg",
+    "source": "/editions/2026-12/assets/child-art-1-original.png"
   },
   {
     "page": "/article-765.html",
@@ -4968,12 +4962,6 @@
     "source": "/art/shishu-durga-cartoon-v5.webp"
   },
   {
-    "page": "/current_issue.html",
-    "url": "https://shishukishora.com/current_issue.html",
-    "image": "/social/955dfc3d128e324d.jpg",
-    "source": "/editions/2026-11/assets/cover-v1.webp"
-  },
-  {
     "page": "/e_library-dakuchhi_gaon-html.html",
     "url": "https://shishukishora.com/e_library-dakuchhi_gaon-html.html",
     "image": "/social/c6c0dc5e52da7ddc.jpg",
@@ -7576,5 +7564,125 @@
     "url": "https://shishukishora.com/books/three-mysteries/line-art.html",
     "image": "/social/3923722d061ffbb7.jpg",
     "source": "/books/three-mysteries/cover.jpg"
+  },
+  {
+    "page": "/editions/2026-12/article-01.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-01.html",
+    "image": "/social/4689eca84a95ed74.jpg",
+    "source": "/editions/2026-12/assets/articles/article-01-v2.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-02.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-02.html",
+    "image": "/social/0d2d51487b773b59.jpg",
+    "source": "/editions/2026-12/assets/articles/article-02-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-03.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-03.html",
+    "image": "/social/c3659534f57ebd39.jpg",
+    "source": "/editions/2026-12/assets/articles/article-03-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-04.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-04.html",
+    "image": "/social/9b68384cbb60ca4b.jpg",
+    "source": "/editions/2026-12/assets/articles/article-04-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-05.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-05.html",
+    "image": "/social/61938914bf57ea25.jpg",
+    "source": "/editions/2026-12/assets/articles/article-05-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-06.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-06.html",
+    "image": "/social/5be8e5035986de20.jpg",
+    "source": "/editions/2026-12/assets/articles/article-06-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-07.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-07.html",
+    "image": "/social/d8398916bb830a43.jpg",
+    "source": "/editions/2026-12/assets/articles/article-07-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-08.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-08.html",
+    "image": "/social/567badf77d669f61.jpg",
+    "source": "/editions/2026-12/assets/articles/article-08-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-09.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-09.html",
+    "image": "/social/21fd1f3f426f17d3.jpg",
+    "source": "/editions/2026-12/assets/articles/article-09-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-10.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-10.html",
+    "image": "/social/f14755de162acd15.jpg",
+    "source": "/editions/2026-12/assets/articles/article-10-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-11.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-11.html",
+    "image": "/social/9f7e7ef5c3565046.jpg",
+    "source": "/editions/2026-12/assets/articles/article-11-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-12.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-12.html",
+    "image": "/social/0b443c470d12668a.jpg",
+    "source": "/editions/2026-12/assets/articles/article-12-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-13.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-13.html",
+    "image": "/social/639d9ff578daa1d8.jpg",
+    "source": "/editions/2026-12/assets/articles/article-13-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-14.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-14.html",
+    "image": "/social/6fc6d2f03b0f1fe2.jpg",
+    "source": "/editions/2026-12/assets/articles/article-14-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-15.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-15.html",
+    "image": "/social/12cfa992ed1f0863.jpg",
+    "source": "/editions/2026-12/assets/articles/article-15-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-16.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-16.html",
+    "image": "/social/b69cbb7eb52f6a44.jpg",
+    "source": "/editions/2026-12/assets/articles/article-16-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-17.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-17.html",
+    "image": "/social/b8fb90cda8b29e12.jpg",
+    "source": "/editions/2026-12/assets/articles/article-17-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/index.html",
+    "url": "https://shishukishora.com/editions/2026-12/",
+    "image": "/social/4d9f3870e0a9ffbb.jpg",
+    "source": "/editions/2026-12/assets/cover-art-v1.png"
+  },
+  {
+    "page": "/current_issue.html",
+    "url": "https://shishukishora.com/editions/2026-12/",
+    "image": "/social/4d9f3870e0a9ffbb.jpg",
+    "source": "/editions/2026-12/assets/cover-art-v1.png"
+  },
+  {
+    "page": "/index.html",
+    "url": "https://shishukishora.com/",
+    "image": "/social/4d9f3870e0a9ffbb.jpg",
+    "source": "/editions/2026-12/assets/cover-art-v1.png"
   }
 ]

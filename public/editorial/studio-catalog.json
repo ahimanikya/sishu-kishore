@@ -37,6 +37,11 @@
       "birthday": null
     },
     {
+      "path": "/writers/arjun-charan-behera.html",
+      "name": "ଅର୍ଜୁନ ଚରଣ ବେହେରା",
+      "birthday": null
+    },
+    {
       "path": "/writers/66393b0de741.html",
       "name": "ଅଶୋକ କୁମାର ପ୍ରଧାନ",
       "birthday": null
@@ -900,6 +905,30 @@
         "/writers/shekhar-kumar-swain.html"
       ],
       "evidence": "Published issue /editions/2026-11/; 24 contributions. Recheck against the actual issue before publication."
+    },
+    {
+      "month": "2026-12",
+      "route": "/editions/2026-12/",
+      "authors": [
+        "/writers/08ddd798056f.html",
+        "/writers/26f88a3357be.html",
+        "/writers/31e0b719b778.html",
+        "/writers/3234455e0870.html",
+        "/writers/3bd88c1233b5.html",
+        "/writers/55f62a9245be.html",
+        "/writers/57b2cccb4266.html",
+        "/writers/69bca452d630.html",
+        "/writers/7ae172e3d1b8.html",
+        "/writers/95e30378a1ca.html",
+        "/writers/a563e88779d8.html",
+        "/writers/arjun-charan-behera.html",
+        "/writers/ced75a694fd6.html",
+        "/writers/d75e5aefba14.html",
+        "/writers/d86d9d088679.html",
+        "/writers/e44ccf4a4e44.html",
+        "/writers/fc19d89e45a8.html"
+      ],
+      "evidence": "Published issue /editions/2026-12/; 17 contributions. Recheck against the actual issue before publication."
     }
   ]
 }

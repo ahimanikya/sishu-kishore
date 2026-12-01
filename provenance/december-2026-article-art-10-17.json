@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-01",
+  "scope": "December articles10–17",
+  "full_source_read": true,
+  "reference_inspected": "public/editions/2026-11/assets/articles/article-16-v2.webp",
+  "mode": "built-in image_gen only",
+  "records": [
+    {
+      "article": 10,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article10: nurturing a child with kind words and stories. In a modest Odia home veranda, an older woman seated on a low stool tells a story with a gentle open hand to an attentive primary-school child sitting beside her with a book in their lap. Their expressions show affection and curiosity. Morning sunlight, a flowering plant and open doorway, intimate medium-wide composition, focus on the two figures and warm relationship. No literal moon or floating symbols.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-14578a6e-cc8b-4927-a5bb-1c3410aef528.png",
+      "source_article": "public/review/2026-12/article-10.html",
+      "asset": "public/editions/2026-12/assets/articles/article-10-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-10-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Warm storytelling relationship, coherent hands/limbs and book, no text."
+      },
+      "ai_generated": true,
+      "sha256": "c4318275b3436f4eaf87d06c436e4152270d1fe8b7d1aa6c0908ddf96bf20e5a"
+    },
+    {
+      "article": 11,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article11: on a cold Kartika Purnima misty dawn in Odisha, a young boy Muna holds a small banana-sheath ritual boat with a clay oil lamp, betel leaf and areca nut. He is still in the house courtyard excitedly inviting his parents; mother bends and affectionately embraces him while father stands smiling in the doorway agreeing to join. Boat visible safely held level, lamp unlit indoors. Pale morning fog beyond courtyard, knit shawls, focus on family promise before the walk, no boat on water.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-ab9d8d23-e753-4a48-abd9-9a2c4252ce55.png",
+      "source_article": "public/review/2026-12/article-11.html",
+      "asset": "public/editions/2026-12/assets/articles/article-11-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-11-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Mother embraces Muna holding banana-sheath boat; father in doorway, mist and shawls; lower figures partially framed but boat/faces intact."
+      },
+      "ai_generated": true,
+      "sha256": "3b80e5db7840522205e18d6db1d4f6aa103e11dc0a68f7905d4c5370f87f23b8"
+    },
+    {
+      "article": 12,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article12: India's unity in diversity, a small group of Indian schoolchildren with varied everyday regional clothing standing together beneath an accurately colored Indian flag (horizontal saffron, white with navy Ashoka Chakra, green) on a school courtyard flagpole, a farmer and craftsperson respectfully alongside. Open unlettered book on a simple lectern signifies constitution; inclusive peaceful civic gathering, not military, no slogans. Bright warm daylight, clear uncluttered composition.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-c39b9536-62e5-4eab-b9e3-9ab81d188656.png",
+      "source_article": "public/review/2026-12/article-12.html",
+      "asset": "public/editions/2026-12/assets/articles/article-12-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-12-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Inclusive civic group with tricolor, open unlettered book and craft/farm adults; coherent visible anatomy. Flag wheel stylized, exact spoke count not authenticated."
+      },
+      "ai_generated": true,
+      "sha256": "4d8bd17c322e3844cb4616954b89bdd9454745a4f5ac4e1db6aadbaa0f8b037c"
+    },
+    {
+      "article": 13,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article13: a child lovingly arranges notebooks, pencils and books on the LOWER shelves of a modest wooden bookcase, father's books on upper shelves. Small neat government-quarters home interior, simple study chair and desk, open doorway shows tiny veranda and mother's green garden. Quiet pride in caring for a rented home, no wealthy mansion, no signboards, no invented recognizable portraits.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-45956238-2ffe-4cf6-96fe-d3362d2fe8d3.png",
+      "source_article": "public/review/2026-12/article-13.html",
+      "asset": "public/editions/2026-12/assets/articles/article-13-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-13-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Child arranges lower shelves, adult books above, mother gardening beyond door; coherent anatomy and warm modest interior."
+      },
+      "ai_generated": true,
+      "sha256": "bd5352ede9fe577c41df3e35e3bc0a3a2703680458735ec2c9cd4322a594a697"
+    },
+    {
+      "article": 14,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article14: a child crouches a respectful distance from one small brown house sparrow eating scattered rice from a shallow dish in a modern flat-roof house courtyard. Nearby tree with a simple small nest box, sheaf of paddy leaned against wall; grandmother gently watches from shaded veranda. Bird free to fly, not caged, natural sparrow anatomy, poignant welcoming friendship, low viewpoint focused on bird and child's kind curiosity.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-318a2979-9760-481e-a9e8-6a34f5bec8e6.png",
+      "source_article": "public/review/2026-12/article-14.html",
+      "asset": "public/editions/2026-12/assets/articles/article-14-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-14-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Free house sparrow eats rice near child, grandmother observes, nest box and paddy; clear distinct human/bird anatomy."
+      },
+      "ai_generated": true,
+      "sha256": "37746d59fe91ac0f1c43ffa2eb931c9700cdda461108947281f59371102486fe"
+    },
+    {
+      "article": 15,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article15: a tiny vulnerable brown bird finds shelter on a rock ledge in the lee of a large protective mountain after a bullying wind broke its nest. Outside shelter, gusts bend a shrub and carry a few twigs/leaves; inside nook bird is safe, mountain immense and calm. Dynamic wide composition contrasting exposed windy valley and cozy sheltered ledge, allegory of strength with kindness. No humans, no mountain human arms, no literal text or speech bubbles.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-a9a412d5-6a23-43cd-883d-e14e70febf03.png",
+      "source_article": "public/review/2026-12/article-15.html",
+      "asset": "public/editions/2026-12/assets/articles/article-15-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-15-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Small bird sheltered by mountain ledge while wind scatters broken nest; no invented humans, clear allegorical source match."
+      },
+      "ai_generated": true,
+      "sha256": "c07de87cd5daf4afb6a0c4d3fdfa08d17257b8482a070c7c718bb1b1332f42a9"
+    },
+    {
+      "article": 16,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article16: lively Bali Yatra fair at Cuttack Mahanadi riverbank in Odisha at dusk. Two excited children with their grandfather stroll past a cane-craft stall and a food stall with round dahi-bara bowls. A Ferris wheel and simple glowing festival gateway in distance, river and traditional boita boat glimpse beyond. Readable distinct foreground group, restrained background crowd silhouettes, warm festive lamps, no lettering/sign text, no cramped collage.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-651547a9-e571-4d47-804c-749dd768c56b.png",
+      "source_article": "public/review/2026-12/article-16.html",
+      "asset": "public/editions/2026-12/assets/articles/article-16-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-16-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "Children and grandfather at Bali Yatra, cane crafts, food bowls, riverboat, Ferris wheel; primary anatomy clear and complete."
+      },
+      "ai_generated": true,
+      "sha256": "cc253842b01d2c45a438279c854ce9db24709a7472699fd8235343127a796b30"
+    },
+    {
+      "article": 17,
+      "prompt": "Use case: illustration-story. Full-bleed landscape 3:2, 1536x1024 editorial illustration for Sishu Kishore Odia children's magazine. Expressive traditional 2D cartoon, confident dark ink outlines, simple readable faces and gestures, broad matte colors with restrained flat shadows, warm classic Indian storybook drawing. No photography, no glossy 3D, no airbrush. No words, lettering, watermark or border. Natural coherent anatomy, exactly two arms and two legs per human, no cropped main figures. Article17: playful close-up still life of Odia enduri pitha for Prathamastami. Several soft white elongated steamed rice-and-urad cakes wrapped in green turmeric leaves on a shallow brass plate. One leaf carefully opened to show white cake, one cut section reveals coconut/chenna/sesame filling, gentle steam. Turmeric plant leaves and a small bowl of coconut nearby, warm household kitchen background kept sparse. Food is hero; no human faces on food, no people, matte 2D outlined cartoon rendering rather than photorealism.",
+      "generation": "built-in image_gen",
+      "native_output": "/Users/ahimanikya/.codex/generated_images/01a232bf-2371-76c2-b74f-97640ef55cbb/exec-39475c01-0346-4a6f-a9c9-f3e8c4767644.png",
+      "source_article": "public/review/2026-12/article-17.html",
+      "asset": "public/editions/2026-12/assets/articles/article-17-v1.webp",
+      "private_original": "editorial-private/december-2026/generated-article-art-2026-12-01/article-17-v1.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "webp_quality": 90,
+      "full_size_visual_review": {
+        "reviewer": "Anvesha",
+        "outcome": "pass_with_noted_limitations",
+        "notes": "White enduri cakes and coconut filling in turmeric-leaf wrappers, steam and brass plate; no text or faces, close food illustration."
+      },
+      "ai_generated": true,
+      "sha256": "2412394b1f8dcaa23dfb071aaebcb601255fc8102acd5677917cf6bc4ed5c295"
+    }
+  ]
+}

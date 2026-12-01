@@ -30,7 +30,7 @@ for w in writers:
     bio=f'<section class="writer-introduction" aria-labelledby="writer-introduction-title"><h2 id="writer-introduction-title">ଲେଖକଙ୍କୁ ଜାଣନ୍ତୁ</h2><p>{escape(w["bio"])}</p><details><summary>ପରିଚୟର ଉତ୍ସ</summary><ul>{source_links}</ul></details></section>'
     text=text.replace('<div class="contribution-heading">',bio+'<div class="contribution-heading">')
     assert text.count('class="writer-introduction"')==1,w['route']
-    if css not in text:text=text.replace('</head>',css+'</head>')
+    if '/writer-discovery.css' not in text:text=text.replace('</head>',css+'</head>')
     for key in ['description','og:description','twitter:description']:text=meta(text,key,w['bio'])
     social='https://shishukishora.com/social/writer-'+w['slug']+'-v1.jpg'
     if w.get('portrait'):
@@ -51,7 +51,7 @@ for w in writers:
 controls='<label class="writer-bio-filter"><input id="writer-biographies" type="checkbox"> ପରିଚୟ ଥିବା ଲେଖକ</label>'
 if 'id="writer-biographies"' not in directory:directory=directory.replace('<p id="writer-count"',controls+'<p id="writer-count"')
 directory=directory.replace('ଲେଖକଙ୍କ ନାମ ଖୋଜନ୍ତୁ<input','ନାମ ବା ସାହିତ୍ୟିକ ନାମ ଖୋଜନ୍ତୁ<input')
-if css not in directory:directory=directory.replace('</head>',css+'</head>')
+if '/writer-discovery.css' not in directory:directory=directory.replace('</head>',css+'</head>')
 directory=re.sub(r'/shishu-magazine.js(?:\?[^"\s]*)?', '/shishu-magazine.js?v=writer-discovery-v1', directory)
 index.write_text(directory)
 print(f'Applied {len(writers)} sourced writer introductions; contribution markup preserved.')

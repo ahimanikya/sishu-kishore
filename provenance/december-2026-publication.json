@@ -1,0 +1,37 @@
+{
+  "issue": "2026-12",
+  "status": "publication-candidate",
+  "route": "/editions/2026-12/",
+  "source_revision": "fa6f82e003737e18de9b8e5f463eccf4560a89b3",
+  "authorization": "Publish the December issue now, then post its first article to the Facebook page with the preview image visible. Subsequent instruction cancels Facebook and requires November theme.",
+  "articles": 17,
+  "drawings": 3,
+  "body_sha256": {
+    "/editions/2026-12/article-01.html": "42d675cf46daaced588ce6ec23aeb1272eccbde0dd46f30f57fc4137fe782ff1",
+    "/editions/2026-12/article-02.html": "0faf9dc08b763e28c7bbf8272867fa0f0c0cb973d97a8a3e39872af99144970b",
+    "/editions/2026-12/article-03.html": "87a944f51c389be36a3d8527f62f961424110efde15695118711898ef583ddf4",
+    "/editions/2026-12/article-04.html": "cc6b3884137384e599466aefc34f54d8831a77d1456e8ee945ba4216cd945229",
+    "/editions/2026-12/article-05.html": "0ac44f5e4c3bd750564bf8f1d0e9fb9b97f8f607c452904635117dfb13a2aeac",
+    "/editions/2026-12/article-06.html": "f955a06cd1f5284daf1921da8bbea88d49219c714c1c2294d04a9d54b67a5d95",
+    "/editions/2026-12/article-07.html": "cb3526c490b6bf83eb87fb95ce05fc4186101f217a3850842a89ec9c74db9d59",
+    "/editions/2026-12/article-08.html": "fe9c6b79b2e50e443f46a243ffb5fc36cc76ea215c45a5ba4946ac688308ac8f",
+    "/editions/2026-12/article-09.html": "324ff28760132302f07679274d35f0e97b9f9aafc74b21461ad7bd4a1eb69876",
+    "/editions/2026-12/article-10.html": "74bcea229ca0df420d6f942bd0d15829d5c52635e5e14acdd8cbd0dac8f55763",
+    "/editions/2026-12/article-11.html": "448869b555af46a9e2eb905edc7b383e808d4225e34fecfe790bbccb2aae8989",
+    "/editions/2026-12/article-12.html": "749fb6bb32947c7431bf4e0ffe6fd45a3fc24ba20017ff98b1f2483db30a3fa7",
+    "/editions/2026-12/article-13.html": "786b7f795a84c5e16855a8f30eeb98ef9e7e0a548291dd071281a975357ded10",
+    "/editions/2026-12/article-14.html": "fc954c4cb4b4fdbc222a41f1e6af7ac975f3d92b715a1ae0d9fa694873aeba38",
+    "/editions/2026-12/article-15.html": "0697efd5cb3c820d8543ea64dac611561d9d4f5acd5098b943e98c083fd10d0c",
+    "/editions/2026-12/article-16.html": "dfefdc440fcd858902700618bba127bd1f8602ce37a6d4dceeef53c3eef22333",
+    "/editions/2026-12/article-17.html": "102cabecb4bc8dc7af54136fceee76b712f45d4b3c29331f78eedb185a2e661d"
+  },
+  "limitations": [
+    "Two author rotation conflicts retained for the explicitly approved December contents; future strict rotation unchanged."
+  ],
+  "illustrated_articles": 17,
+  "author_resolution": {
+    "article-06": "Source-only new profile; no fabricated biography or portrait.",
+    "article-08": "Unique exact name and literary context match to existing26f88a3357be.",
+    "article-09": "Unique exact name and science context match to existinge44ccf4a4e44."
+  }
+}
