@@ -514,7 +514,13 @@
     {
       "path": "/writers/d4a1c781b77f.html",
       "name": "ପ୍ରଶାନ୍ତ କୁମାର ଦାଶ",
-      "birthday": null
+      "birthday": {
+        "day": 13,
+        "month": 12,
+        "year": 1963,
+        "approved": true,
+        "source": "User supplied 2 December 2026; exact existing canonical name."
+      }
     },
     {
       "path": "/writers/fc19d89e45a8.html",
@@ -914,21 +920,25 @@
         "/writers/26f88a3357be.html",
         "/writers/31e0b719b778.html",
         "/writers/3234455e0870.html",
-        "/writers/3bd88c1233b5.html",
+        "/writers/5127a44ec63e.html",
         "/writers/55f62a9245be.html",
         "/writers/57b2cccb4266.html",
         "/writers/69bca452d630.html",
         "/writers/7ae172e3d1b8.html",
+        "/writers/908c7bf20e5b.html",
         "/writers/95e30378a1ca.html",
         "/writers/a563e88779d8.html",
         "/writers/arjun-charan-behera.html",
+        "/writers/c4e96a0c83de.html",
         "/writers/ced75a694fd6.html",
         "/writers/d75e5aefba14.html",
         "/writers/d86d9d088679.html",
+        "/writers/d878ef9ba83c.html",
         "/writers/e44ccf4a4e44.html",
+        "/writers/fba8a7194ce5.html",
         "/writers/fc19d89e45a8.html"
       ],
-      "evidence": "Published issue /editions/2026-12/; 17 contributions. Recheck against the actual issue before publication."
+      "evidence": "Published issue /editions/2026-12/; 21 contributions. Recheck against the actual issue before publication."
     }
   ]
 }

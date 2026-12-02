@@ -6,10 +6,10 @@ const read=route=>fs.readFileSync('public'+route,'utf8');
 const decode=s=>s.replace(/&#x([\da-f]+);|&#(\d+);|&(amp|lt|gt|quot|apos);/gi,(m,h,d,n)=>h?String.fromCodePoint(parseInt(h,16)):d?String.fromCodePoint(Number(d)):({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"})[n.toLowerCase()]);
 const body=s=>decode(s.match(/<div class="literary-text">([\s\S]*?)<\/div>/)[1]);
 const D='/editions/2026-12/';
-test('December preserves all approved writing and order in seventeen separate illustrated November-theme pages',()=>{
+test('December preserves all approved writing and order in twenty-one separate illustrated November-theme pages',()=>{
  const items=JSON.parse(read('/edition-reader.json'))[D].items;
- assert.equal(items.length,17);
- const expected=Array.from({length:17},(_,i)=>D+`article-${String(i+1).padStart(2,'0')}.html`);
+ assert.equal(items.length,21);
+ const expected=Array.from({length:22},(_,i)=>i+1).filter(n=>n!==13).map(n=>D+`article-${String(n).padStart(2,'0')}.html`);
  assert.deepEqual(items.map(item=>item.href),expected);
  const receipt=JSON.parse(fs.readFileSync('provenance/december-2026-publication.json'));
  for(const item of items){

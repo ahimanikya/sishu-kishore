@@ -77,7 +77,32 @@
       "year": 1958,
       "source": "User-supplied November birthdays, 31 October 2026; identity already linked in /editions/2026-11/#birthdays",
       "approved": true
+    },
+    "/writers/d4a1c781b77f.html": {
+      "day": 13,
+      "month": 12,
+      "year": 1963,
+      "approved": true,
+      "source": "User supplied 2 December 2026; exact existing canonical name."
     }
   },
-  "notes": "Verified adult author birthdays only. Missing years remain null. Unresolved identities remain excluded."
+  "notes": "Adult author birthdays supplied or approved by the editor. Missing years remain null. Unlinked names are shown without invented profile links.",
+  "unlinked": [
+    {
+      "name": "ଚାରୁଲତା ସ୍ୱାଇଁ",
+      "day": 5,
+      "month": 12,
+      "year": 1957,
+      "approved": true,
+      "source": "User supplied charulata swain - 05.12.1957 on 2 December 2026; no canonical writer profile established."
+    },
+    {
+      "name": "ଯୁଗଳ କିଶୋର ଷଡ଼ଙ୍ଗୀ",
+      "day": 9,
+      "month": 12,
+      "year": 1946,
+      "approved": true,
+      "source": "User supplied jugal kishore sarangi 09.12.1946 on 2 December 2026; Odia name supported by magazine news."
+    }
+  ]
 }

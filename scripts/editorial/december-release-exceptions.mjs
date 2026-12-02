@@ -3,7 +3,6 @@ export function applyDecemberReleaseExceptions(report, candidate, previous) {
  const accepted=[];
  if(candidate.issue !== '2026-12' || previous.issue !== '2026-11') return {report,accepted};
  const exceptions=new Map([
-  ['/writers/3bd88c1233b5.html',['/editions/2026-12/article-13.html','/editions/2026-11/article-08.html']],
   ['/writers/d86d9d088679.html',['/editions/2026-12/article-15.html','/editions/2026-11/article-17.html']],
  ]);
  let errors=[...report.errors];

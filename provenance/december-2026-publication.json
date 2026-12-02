@@ -4,7 +4,7 @@
   "route": "/editions/2026-12/",
   "source_revision": "fa6f82e003737e18de9b8e5f463eccf4560a89b3",
   "authorization": "Publish the December issue now, then post its first article to the Facebook page with the preview image visible. Subsequent instruction cancels Facebook and requires November theme.",
-  "articles": 17,
+  "articles": 21,
   "drawings": 3,
   "body_sha256": {
     "/editions/2026-12/article-01.html": "42d675cf46daaced588ce6ec23aeb1272eccbde0dd46f30f57fc4137fe782ff1",
@@ -19,19 +19,57 @@
     "/editions/2026-12/article-10.html": "74bcea229ca0df420d6f942bd0d15829d5c52635e5e14acdd8cbd0dac8f55763",
     "/editions/2026-12/article-11.html": "448869b555af46a9e2eb905edc7b383e808d4225e34fecfe790bbccb2aae8989",
     "/editions/2026-12/article-12.html": "749fb6bb32947c7431bf4e0ffe6fd45a3fc24ba20017ff98b1f2483db30a3fa7",
-    "/editions/2026-12/article-13.html": "786b7f795a84c5e16855a8f30eeb98ef9e7e0a548291dd071281a975357ded10",
     "/editions/2026-12/article-14.html": "fc954c4cb4b4fdbc222a41f1e6af7ac975f3d92b715a1ae0d9fa694873aeba38",
     "/editions/2026-12/article-15.html": "0697efd5cb3c820d8543ea64dac611561d9d4f5acd5098b943e98c083fd10d0c",
     "/editions/2026-12/article-16.html": "dfefdc440fcd858902700618bba127bd1f8602ce37a6d4dceeef53c3eef22333",
-    "/editions/2026-12/article-17.html": "102cabecb4bc8dc7af54136fceee76b712f45d4b3c29331f78eedb185a2e661d"
+    "/editions/2026-12/article-17.html": "102cabecb4bc8dc7af54136fceee76b712f45d4b3c29331f78eedb185a2e661d",
+    "/editions/2026-12/article-18.html": "5da17540031a57be80092279f65a88038c5152e499d619c9049563e21d5d82d9",
+    "/editions/2026-12/article-19.html": "523bd2d43dc99c7b0d7b144f146db21a853d8c04b02e1232f26aabaf14b88c1d",
+    "/editions/2026-12/article-20.html": "8ddec086f4d2d2f0e09245849a49a6805c86a090fad50cddd79093c55bdb9400",
+    "/editions/2026-12/article-21.html": "7e0e0fb840dad2e26c3df6cbf042e8ec2d6287f783b7c2d446cb42a9c15842bf",
+    "/editions/2026-12/article-22.html": "52c3f34a99430c195a92ca5ac7a041d006755ab93d9b49533d5cd197efeab838"
   },
   "limitations": [
-    "Two author rotation conflicts retained for the explicitly approved December contents; future strict rotation unchanged."
+    "One previously approved December rotation exception remains for Sarat Kumar Panda; Nirupama Kabi is now deferred."
   ],
-  "illustrated_articles": 17,
+  "illustrated_articles": 21,
   "author_resolution": {
     "article-06": "Source-only new profile; no fabricated biography or portrait.",
     "article-08": "Unique exact name and literary context match to existing26f88a3357be.",
     "article-09": "Unique exact name and science context match to existinge44ccf4a4e44."
+  },
+  "correction": "Editor requested Nirupama Kabi deferred to January and five missed poems added on 2 December 2026.",
+  "added_poems": [
+    {
+      "route": "/editions/2026-12/article-18.html",
+      "source": "Editor supplied verbatim in chat 2 December 2026",
+      "body_sha256": "5da17540031a57be80092279f65a88038c5152e499d619c9049563e21d5d82d9"
+    },
+    {
+      "route": "/editions/2026-12/article-19.html",
+      "source": "Editor supplied verbatim in chat 2 December 2026",
+      "body_sha256": "523bd2d43dc99c7b0d7b144f146db21a853d8c04b02e1232f26aabaf14b88c1d"
+    },
+    {
+      "route": "/editions/2026-12/article-20.html",
+      "source": "Editor supplied verbatim in chat 2 December 2026",
+      "body_sha256": "8ddec086f4d2d2f0e09245849a49a6805c86a090fad50cddd79093c55bdb9400"
+    },
+    {
+      "route": "/editions/2026-12/article-21.html",
+      "source": "Editor supplied verbatim in chat 2 December 2026",
+      "body_sha256": "7e0e0fb840dad2e26c3df6cbf042e8ec2d6287f783b7c2d446cb42a9c15842bf"
+    },
+    {
+      "route": "/editions/2026-12/article-22.html",
+      "source": "Editor supplied verbatim in chat 2 December 2026",
+      "body_sha256": "52c3f34a99430c195a92ca5ac7a041d006755ab93d9b49533d5cd197efeab838"
+    }
+  ],
+  "deferred": {
+    "route": "/review/2027-01/eiti-ama-ghara.html",
+    "former_route": "/editions/2026-12/article-13.html",
+    "body_sha256": "786b7f795a84c5e16855a8f30eeb98ef9e7e0a548291dd071281a975357ded10",
+    "authorization": "Remove poem of Nirupama Kabi. Her poem was published last month. May be shifted to January 27."
   }
 }

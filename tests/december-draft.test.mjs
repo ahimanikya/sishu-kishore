@@ -14,7 +14,7 @@ const poems = [
 ];
 
 test('December and January drafts retain original poems with independent navigation', () => {
-  assert.equal((read(january+'index.html').match(/class="ia-article-card"/g)||[]).length,3);
+  assert.equal((read(january+'index.html').match(/class="ia-article-card"/g)||[]).length,4);
   for (const route of [december+'index.html',january+'index.html',...poems.map(p=>p.prefix+p.slug+'.html')]) {
     const html=read(route);
     assert.match(html, /<html lang="or"/);
@@ -45,11 +45,11 @@ const decode = text => text.replace(/&#x([\da-f]+);|&#(\d+);|&(amp|lt|gt|quot|ap
   (match,hex,decimal,named) => hex ? String.fromCodePoint(parseInt(hex,16)) : decimal ? String.fromCodePoint(Number(decimal)) : ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"})[named.toLowerCase()]);
 const literaryBodies = html => [...html.matchAll(/<div class="literary-text">([\s\S]*?)<\/div>/g)].map(match=>decode(match[1]));
 
-test('December review contains all seventeen writings in order and three original drawings', () => {
+test('December review contains all twenty-one writings in order and three original drawings', () => {
   const landing=read(december+'index.html'),reader=read(december+'reader.html');
-  const expected=Array.from({length:17},(_,i)=>`article-${String(i+1).padStart(2,'0')}.html`);
+  const expected=Array.from({length:22},(_,i)=>i+1).filter(n=>n!==13).map(n=>`article-${String(n).padStart(2,'0')}.html`);
   const entries=[...landing.matchAll(/<a\b[^>]*>/g)].map(m=>m[0]).filter(tag=>/class="content-title"/.test(tag)).map(tag=>tag.match(/href="([^"]+)"/)[1]);
-  assert.deepEqual(entries,expected,'Contents must retain all seventeen entries and their editorial order');
+  assert.deepEqual(entries,expected,'Contents must retain all twenty-one entries and their editorial order');
   assert.doesNotMatch(landing + reader, /class="draft-label"|class="review-note"/);
   const bodies=[];
   for(const filename of expected){

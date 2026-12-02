@@ -7638,12 +7638,6 @@
     "source": "/editions/2026-12/assets/articles/article-12-v1.webp"
   },
   {
-    "page": "/editions/2026-12/article-13.html",
-    "url": "https://shishukishora.com/editions/2026-12/article-13.html",
-    "image": "/social/639d9ff578daa1d8.jpg",
-    "source": "/editions/2026-12/assets/articles/article-13-v1.webp"
-  },
-  {
     "page": "/editions/2026-12/article-14.html",
     "url": "https://shishukishora.com/editions/2026-12/article-14.html",
     "image": "/social/6fc6d2f03b0f1fe2.jpg",
@@ -7684,5 +7678,89 @@
     "url": "https://shishukishora.com/",
     "image": "/social/4d9f3870e0a9ffbb.jpg",
     "source": "/editions/2026-12/assets/cover-art-v1.png"
+  },
+  {
+    "page": "/editions/2026-12/article-18.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-18.html",
+    "image": "/social/d6c5e7376c3419be.jpg",
+    "source": "/editions/2026-12/assets/articles/article-18-v1.webp"
+  },
+  {
+    "page": "/review/2026-12/article-18.html",
+    "url": "https://shishukishora.com/review/2026-12/article-18.html",
+    "image": "/social/d6c5e7376c3419be.jpg",
+    "source": "/editions/2026-12/assets/articles/article-18-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-19.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-19.html",
+    "image": "/social/5c893715cea059ac.jpg",
+    "source": "/editions/2026-12/assets/articles/article-19-v1.webp"
+  },
+  {
+    "page": "/review/2026-12/article-19.html",
+    "url": "https://shishukishora.com/review/2026-12/article-19.html",
+    "image": "/social/5c893715cea059ac.jpg",
+    "source": "/editions/2026-12/assets/articles/article-19-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-20.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-20.html",
+    "image": "/social/244a3e3532c86570.jpg",
+    "source": "/editions/2026-12/assets/articles/article-20-v1.webp"
+  },
+  {
+    "page": "/review/2026-12/article-20.html",
+    "url": "https://shishukishora.com/review/2026-12/article-20.html",
+    "image": "/social/244a3e3532c86570.jpg",
+    "source": "/editions/2026-12/assets/articles/article-20-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-21.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-21.html",
+    "image": "/social/5dd75b27984cacf4.jpg",
+    "source": "/editions/2026-12/assets/articles/article-21-v1.webp"
+  },
+  {
+    "page": "/review/2026-12/article-21.html",
+    "url": "https://shishukishora.com/review/2026-12/article-21.html",
+    "image": "/social/5dd75b27984cacf4.jpg",
+    "source": "/editions/2026-12/assets/articles/article-21-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-22.html",
+    "url": "https://shishukishora.com/editions/2026-12/article-22.html",
+    "image": "/social/5a40f85d894da06b.jpg",
+    "source": "/editions/2026-12/assets/articles/article-22-v1.webp"
+  },
+  {
+    "page": "/review/2026-12/article-22.html",
+    "url": "https://shishukishora.com/review/2026-12/article-22.html",
+    "image": "/social/5a40f85d894da06b.jpg",
+    "source": "/editions/2026-12/assets/articles/article-22-v1.webp"
+  },
+  {
+    "page": "/editions/2026-12/article-13.html",
+    "url": "https://shishukishora.com/review/2027-01/eiti-ama-ghara.html",
+    "image": "/social/4689eca84a95ed74.jpg",
+    "source": null
+  },
+  {
+    "page": "/review/2026-12/article-13.html",
+    "url": "https://shishukishora.com/review/2027-01/eiti-ama-ghara.html",
+    "image": "/social/4689eca84a95ed74.jpg",
+    "source": null
+  },
+  {
+    "page": "/review/2027-01/eiti-ama-ghara.html",
+    "url": "https://shishukishora.com/review/2027-01/eiti-ama-ghara.html",
+    "image": "/social/639d9ff578daa1d8.jpg",
+    "source": null
+  },
+  {
+    "page": "/review/2027-01/index.html",
+    "url": "https://shishukishora.com/review/2027-01/",
+    "image": "/social/8362ddd4744c3081.jpg",
+    "source": null
   }
 ]
