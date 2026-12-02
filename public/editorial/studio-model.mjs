@@ -1,5 +1,7 @@
+import {validateBirthday} from './author-birthday-model.mjs';
 // Shared browser/server record validation. Review readiness is not publication approval.
 export const FORMAT='sishu-editor-studio-v1';
+export const SECTIONS_FORMAT='sishu-editor-studio-v2';
 export const CHECKS=['source','rights','proof','identity','art','language'];
 const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
 const str=(v,max=30000)=>{if(typeof v!=='string'||v.length>max)throw Error('Invalid draft text.');return v;};
@@ -11,11 +13,11 @@ const month=v=>typeof v==='string'&&/^(?:19|20|21)\d{2}-(0[1-9]|1[0-2])$/.test(v
 export function precedingMonth(value){if(!month(value))throw Error('Choose the issue month.');const[y,m]=value.split('-').map(Number);return m===1?`${y-1}-12`:`${y}-${String(m-1).padStart(2,'0')}`;}
 export function newWorkspace(kind='magazine'){
  if(!['magazine','book'].includes(kind))throw Error('Unknown publication type.');
- return {format:FORMAT,kind,title:'',state:'draft',month:'',theme:'',cover:{image:'',brief:'',reviewed:false},editorial:{title:'',byline:'',text:'',reviewed:false},previous:null,book:{illustrated:true,audience:'',readingMode:'shared',sourceLanguage:'or',languages:['or'],outputs:[{format:'web',reviewed:false}],languageReviews:{or:false,en:false}},entries:[]};
+ return {format:FORMAT,kind,title:'',state:'draft',month:'',theme:'',cover:{image:'',brief:'',reviewed:false},editorial:{title:'',byline:'',text:'',reviewed:false},previous:null,book:{illustrated:true,audience:'',readingMode:'shared',sourceLanguage:'or',languages:['or'],outputs:[{format:'web',reviewed:false}],languageReviews:{or:false,en:false}},entries:[],childrenArt:[],editionBirthdays:[]};
 }
 export function newEntry(id=crypto.randomUUID()) {return {id,title:'',byline:'',authorProfiles:[],language:'or',text:'',source:'',credits:'',image:'',brief:'',checks:Object.fromEntries(CHECKS.map(k=>[k,false]))};}
 export function validateWorkspace(value){
- if(!object(value)||value.format!==FORMAT||!['draft','review'].includes(value.state))throw Error('This is not a supported Studio draft.');
+ if(!object(value)||![FORMAT,SECTIONS_FORMAT].includes(value.format)||!['draft','review'].includes(value.state))throw Error('This is not a supported Studio draft.');
  const out=newWorkspace(value.kind);out.title=str(value.title,240);out.state=value.state;out.month=str(value.month,7);if(out.month&&!month(out.month))throw Error('Invalid issue month.');out.theme=str(value.theme,5000);
  if(!object(value.cover)||!object(value.editorial)||!object(value.book))throw Error('The publication plan is incomplete.');
  out.cover={image:str(value.cover.image,500),brief:str(value.cover.brief,5000),reviewed:bool(value.cover.reviewed)};if(!imagePath(out.cover.image))throw Error('Choose an image path on this site.');
@@ -25,6 +27,17 @@ export function validateWorkspace(value){
  const formats=new Set();out.book.outputs=list(b.outputs,4).map(o=>{if(!object(o)||!['web','pdf','epub','print'].includes(o.format)||formats.has(o.format))throw Error('Invalid book output format.');formats.add(o.format);return {format:o.format,reviewed:bool(o.reviewed)};});
  if(value.previous!==null){const p=value.previous;if(!object(p)||!month(p.month))throw Error('Invalid previous-issue details.');const authors=list(p.authors);if(authors.some(a=>!profilePath(a))||new Set(authors).size!==authors.length)throw Error('Invalid previous-issue author identities.');out.previous={month:p.month,authors:[...authors],evidence:str(p.evidence,5000)};}
  const ids=new Set();out.entries=list(value.entries,100).map(e=>{if(!object(e)||typeof e.id!=='string'||!/^[a-zA-Z0-9_-]{1,80}$/.test(e.id)||ids.has(e.id))throw Error('A contribution ID is invalid or duplicated.');ids.add(e.id);const n=newEntry(e.id);for(const k of ['title','byline','text','source','credits','image','brief'])n[k]=str(e[k],k==='text'?60000:k==='title'||k==='byline'?240:5000);n.authorProfiles=[...list(e.authorProfiles,20)];if(n.authorProfiles.some(a=>!profilePath(a))||new Set(n.authorProfiles).size!==n.authorProfiles.length)throw Error('Invalid author profile link.');if(!['or','en'].includes(e.language)||!imagePath(n.image))throw Error('Invalid contribution language or image path.');n.language=e.language;for(const k of CHECKS)n.checks[k]=bool(e.checks?.[k]);return n;});
+ const artIds=new Set();out.childrenArt=list(value.childrenArt??[],100).map(a=>{
+  if(!object(a)||typeof a.id!=='string'||!/^[a-zA-Z0-9_-]{1,80}$/.test(a.id)||artIds.has(a.id))throw Error('A drawing ID is invalid or duplicated.');artIds.add(a.id);
+  const item={id:a.id,title:str(a.title,240),artist:str(a.artist,240),details:str(a.details,5000),image:str(a.image,500),source:str(a.source,5000),rotation:a.rotation??0};
+  if(!imagePath(item.image))throw Error('Choose a drawing image path on this site.');if(![0,90,180,270].includes(item.rotation))throw Error('Choose a quarter-turn drawing rotation.');return item;
+ });
+ const birthdayKeys=new Set();out.editionBirthdays=list(value.editionBirthdays??[],100).map(a=>{
+  if(!object(a))throw Error('Invalid edition birthday.');const name=str(a.name,240),profile=str(a.profile??'',500),birthday=validateBirthday(a.birthday);
+  if(!name.trim()||profile&&!profilePath(profile)||!birthday)throw Error('Invalid edition birthday identity.');
+  const key=profile||name.normalize('NFC').trim();if(birthdayKeys.has(key))throw Error('Duplicate edition birthday.');birthdayKeys.add(key);return {name,profile,birthday};
+ });
+ if(value.format===SECTIONS_FORMAT||out.childrenArt.length||out.editionBirthdays.length)out.format=SECTIONS_FORMAT;
  if(new TextEncoder().encode(JSON.stringify(out)).length>700000)throw Error('The draft is too large. Prepare it in smaller parts.');return structuredClone(out);
 }
 export function reviewProblems(raw){const d=validateWorkspace(raw),problems=[];if(!d.title.trim())problems.push('Enter a publication title.');if(!d.entries.length)problems.push('Add at least one contribution.');if(!d.cover.image||!d.cover.brief.trim()||!d.cover.reviewed)problems.push('Complete the cover image, concept and review.');if(!d.editorial.title.trim()||!d.editorial.byline.trim()||!d.editorial.text.trim()||!d.editorial.reviewed)problems.push('Complete the editorial or introduction, credits and review.');
